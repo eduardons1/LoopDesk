@@ -1,0 +1,102 @@
+[
+  {
+    "code": "CAL-01",
+    "ticket_text": "nao lembro minha senha de jeito nenhum, me ajuda a entrar",
+    "expected_article_id": "faq-reset-password"
+  },
+  {
+    "code": "CAL-02",
+    "ticket_text": "Digitei a senha errada várias vezes e agora não me deixa mais tentar.",
+    "expected_article_id": "faq-login-blocked"
+  },
+  {
+    "code": "CAL-03",
+    "ticket_text": "O que um usuário do tipo Profissional consegue enxergar?",
+    "expected_article_id": "faq-permissions"
+  },
+  {
+    "code": "CAL-04",
+    "ticket_text": "vou ao dentista quinta as 15h, como fecho so esse pedaço da agenda",
+    "expected_article_id": "faq-block-time"
+  },
+  {
+    "code": "CAL-05",
+    "ticket_text": "Dá para deixar um cliente marcado de 15 em 15 dias?",
+    "expected_article_id": "faq-recurring-booking"
+  },
+  {
+    "code": "CAL-06",
+    "ticket_text": "Quando alguém desiste, o sistema avisa quem estava esperando uma vaga?",
+    "expected_article_id": "faq-waitlist"
+  },
+  {
+    "code": "CAL-07",
+    "ticket_text": "Com quanto tempo de antecedência o cliente recebe o aviso por e-mail?",
+    "expected_article_id": "faq-email-reminders"
+  },
+  {
+    "code": "CAL-08",
+    "ticket_text": "quero passar meus contatos de outro sistema pra ca, qual arquivo vcs aceitam",
+    "expected_article_id": "faq-import-clients"
+  },
+  {
+    "code": "CAL-09",
+    "ticket_text": "Meus compromissos pessoais do Google podem travar a agenda de atendimento?",
+    "expected_article_id": "faq-google-calendar"
+  },
+  {
+    "code": "CAL-10",
+    "ticket_text": "Consigo ver minha agenda no iPhone quando estou sem internet?",
+    "expected_article_id": "faq-mobile-app"
+  },
+  {
+    "code": "CAL-11",
+    "ticket_text": "Tentei editar um serviço e apareceu AG-403.",
+    "expected_article_id": "doc-error-codes"
+  },
+  {
+    "code": "CAL-12",
+    "ticket_text": "Quantas unidades posso ter no plano Equipe?",
+    "expected_article_id": "doc-plans-and-limits"
+  },
+  {
+    "code": "CAL-13",
+    "ticket_text": "Vocês emitem certificado para os alunos do meu curso?",
+    "expected_article_id": null
+  },
+  {
+    "code": "CAL-14",
+    "ticket_text": "da pra integrar com a maquininha de cartao do balcao?",
+    "expected_article_id": null
+  },
+  {
+    "code": "CAL-15",
+    "ticket_text": "Quero criar um questionário de saúde para o paciente preencher antes da consulta.",
+    "expected_article_id": null
+  },
+  {
+    "code": "CAL-16",
+    "ticket_text": "O som de notificação do computador parou de tocar.",
+    "expected_article_id": null
+  },
+  {
+    "code": "CAL-17",
+    "ticket_text": "Vocês têm vaga de emprego para atendimento?",
+    "expected_article_id": null
+  },
+  {
+    "code": "CAL-18",
+    "ticket_text": "como coloco musica ambiente no salao pelo sistema",
+    "expected_article_id": null
+  },
+  {
+    "code": "CAL-19",
+    "ticket_text": "Preciso de um relatório com a previsão do tempo para os dias agendados.",
+    "expected_article_id": null
+  },
+  {
+    "code": "CAL-20",
+    "ticket_text": "Qual é a melhor tinta para cabelo cacheado?",
+    "expected_article_id": null
+  }
+]
