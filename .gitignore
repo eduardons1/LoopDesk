@@ -17,9 +17,9 @@ __pycache__/
 .DS_Store
 
 # Planning and agent files, kept local
-.claude/
-.specify/
-specs/
-docs/
-AGENTS.md
-CLAUDE.md
+/.claude/
+/.specify/
+/specs/
+/docs/
+/AGENTS.md
+/CLAUDE.md
