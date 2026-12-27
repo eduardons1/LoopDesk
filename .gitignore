@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+
+# Local tooling
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+
+# Planning and agent files, kept local
+.claude/
+.specify/
+specs/
+docs/
+AGENTS.md
+CLAUDE.md
