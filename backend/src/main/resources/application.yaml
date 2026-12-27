@@ -1,0 +1,77 @@
+spring:
+  application:
+    name: helpdesk
+  config:
+    # Local runs read the same .env used by Docker Compose.
+    import: "optional:file:../.env[.properties]"
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/helpdesk}
+    username: helpdesk
+    password: ${DB_PASSWORD:helpdesk}
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    username: helpdesk
+    password: ${RABBITMQ_PASSWORD:helpdesk}
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      # The app must keep working without Redis, so give up quickly.
+      connect-timeout: 500ms
+      timeout: 500ms
+  ai:
+    # Chat models are built in code from helpdesk.ai.models, because autoconfiguration accepts only one.
+    model:
+      chat: none
+      decision: none
+      embedding: ollama
+      image: none
+      moderation: none
+      audio:
+        speech: none
+        transcription: none
+    ollama:
+      base-url: ${OLLAMA_URL:http://localhost:11434}
+      embedding:
+        model: bge-m3
+    vectorstore:
+      pgvector:
+        table-name: kb_chunk
+        dimensions: 1024
+        index-type: none
+        distance-type: cosine_distance
+        initialize-schema: false
+
+server:
+  servlet:
+    session:
+      timeout: 8h
+      cookie:
+        http-only: true
+        same-site: lax
+
+helpdesk:
+  owner:
+    username: ${OWNER_USERNAME:}
+    password-hash: ${OWNER_PASSWORD_HASH:}
+  ai:
+    monthly-cap-usd: 10
+    call-timeout: 10s
+    providers:
+      xai:
+        base-url: https://api.x.ai/v1
+        api-key: ${XAI_API_KEY:}
+      openrouter:
+        base-url: https://openrouter.ai/api/v1
+        api-key: ${OPENROUTER_API_KEY:}
+    # Fallback order. Prices are in USD per million tokens.
+    models:
+      - provider: xai
+        model: grok-4.3
+        reasoning-effort: none
+        input-price: 1.25
+        output-price: 2.50
+      - provider: xai
+        model: grok-4.7
+        reasoning-effort: low
+        input-price: 2.00
+        output-price: 6.00
